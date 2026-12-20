@@ -95,4 +95,4 @@ O kit não é oficial da OpenAI: as receitas, o conferidor e as contas são noss
 
 ## Licença
 
-MIT. Projetos e cursos gratuitos: https://arckhe
+MIT. Projetos e cursos gratuitos: https://github.com/linnoff88-dev/arckhe-gptlive12
