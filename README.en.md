@@ -1,6 +1,6 @@
 # gptlive12 — the AI that sees you, hears you, and talks at the same time (GPT-Live-1.2)
 
-[![gptlive12](guia/assets/banner-en.jpg)](https://inematds.github.io/gptlive12/guia/en/)
+[![gptlive12](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gptlive12/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -15,14 +15,14 @@ Just copy a recipe to use it. The kit requires Python 3, and the web example req
 
 ## 📖 User guide
 
-Full guide **https://inematds.github.io/gptlive12/guia/en/**
+Full guide **https://linnoff88-dev.github.io/arckhe-gptlive12/guia/en/**
 
 Build from scratch with [PLAYBOOK.md](PLAYBOOK.md) · [EN](PLAYBOOK.en.md) · [ES](PLAYBOOK.es.md)
 
 ## Request to paste into your AI
 
 ```text
-Use o kit gptlive12 (https://github.com/inematds/gptlive12) para me ajudar a montar uma conversa ao vivo com o GPT-Live-1.2 (voz + câmera). Primeiro me pergunte: o que eu quero que ele acompanhe, se precisa ver (câmera) ou só ouvir, e quão rigoroso ele deve ser. Depois escreva o prompt da sessão com cinco partes: o papel ("você é…"), quando me interromper, quando ficar quieto e esperar, o que fazer se não enxergar (pedir para aproximar ou mudar o ângulo) e o que nunca afirmar sem ver. Até 180 palavras. Diga onde pôr a câmera, qual speech_eagerness usar (low, medium ou high) e quanto custa por hora pela tabela oficial (US$ 0,05/min só áudio, 0,07/min com vídeo, 0,02/min em standby, backend à parte). Se você puder rodar programas aqui, baixe o kit e confira com: python3 -m kit conferir "<o prompt>". Meu caso é:
+Use o kit gptlive12 (https://github.com/linnoff88-dev/arckhe-gptlive12) para me ajudar a montar uma conversa ao vivo com o GPT-Live-1.2 (voz + câmera). Primeiro me pergunte: o que eu quero que ele acompanhe, se precisa ver (câmera) ou só ouvir, e quão rigoroso ele deve ser. Depois escreva o prompt da sessão com cinco partes: o papel ("você é…"), quando me interromper, quando ficar quieto e esperar, o que fazer se não enxergar (pedir para aproximar ou mudar o ângulo) e o que nunca afirmar sem ver. Até 180 palavras. Diga onde pôr a câmera, qual speech_eagerness usar (low, medium ou high) e quanto custa por hora pela tabela oficial (US$ 0,05/min só áudio, 0,07/min com vídeo, 0,02/min em standby, backend à parte). Se você puder rodar programas aqui, baixe o kit e confira com: python3 -m kit conferir "<o prompt>". Meu caso é:
 ```
 
 ## What's in the kit
@@ -53,7 +53,7 @@ Usage in the ChatGPT app is covered by your plan. The rates come from the offici
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/inematds/gptlive12 && cd gptlive12` | 🧠 or 🤖 |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-gptlive12 && cd gptlive12` | 🧠 or 🤖 |
 | 2 | Run the tests | `python3 -m unittest discover -s tests` → `Ran 24 tests … OK` | ⚙️ |
 | 3 | Choose a recipe | `python3 -m kit receitas` and `python3 -m kit receita conserto` | 🧠 |
 | 4 | Check your prompt | `python3 -m kit conferir "<prompt>"` → score of 5/5 | ⚙️ |
@@ -95,4 +95,4 @@ The kit is not an official OpenAI product. We created the recipes, the checker, 
 
 ## License
 
-MIT. Free projects and courses at https://inema.club
+MIT. Free projects and courses at https://arckhe
